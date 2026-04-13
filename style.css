@@ -1,0 +1,107 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+/* HEADER */
+header {
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* MENU */
+nav {
+  background: #1b263b;
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00b4d8;
+}
+
+/* BANNER */
+.banner {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* MAIN */
+main {
+  width: 70%;
+}
+
+/* SECTIONS */
+section {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* IMAGES */
+img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* SIDEBAR */
+aside {
+  width: 30%;
+  background: #ddd;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  width: 30%;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  background: #0077b6;
+  color: white;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+.card a:hover {
+  background: #023e8a;
+}
+
+/* FOOTER */
+footer {
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
